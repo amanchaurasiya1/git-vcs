@@ -1,5 +1,2 @@
 this is text file named data.txt
-this is changing in data 1 now
-
-this is new line in data1
-this is mistake1
+adding more data on 
