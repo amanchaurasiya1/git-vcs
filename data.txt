@@ -1,0 +1,2 @@
+this is text file named data.txt
+adding more data on 
